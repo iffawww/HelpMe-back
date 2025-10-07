@@ -1,0 +1,14 @@
+[
+  {
+    "id": "1",
+    "title": "Pemrograman Dasar",
+    "author": "Afifatun Nahriyah",
+    "publisher": "Informatika Press"
+  },
+  {
+    "id": "2",
+    "title": "Algoritma dan Struktur Data",
+    "author": "Budi Santoso",
+    "publisher": "Tekno Media"
+  }
+]
